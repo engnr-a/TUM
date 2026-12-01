@@ -1,5 +1,9 @@
 # BRM session log
 
+## 2026-12-01 · Chapter 3 notes
+
+- Created the [Chapter 3 notes file](../study/ch03/notes.md) with all five numbered textbook sections, PDF page links, and space for extracts, explanations, and summaries. Added it to the study index.
+
 ## 2026-12-01 · Workspace setup and source review
 
 - Established the course-neutral TUM root and BRM-specific startup instructions, skills, study index and templates. Kept the original empty Chapter 1 file and both Week 4 filenames.

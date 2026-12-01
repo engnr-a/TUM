@@ -1,6 +1,6 @@
 # The Effect · textbook review checkpoint
 
-The [local textbook export](../Official/Textbook/The%20Effect%20-%20Complete%20Book.pdf) has 427 viewer pages and a matching `N/427` footer. Use its one-based page number and the section label. The web edition and published editions have their own locators.
+The [local textbook export](../Textbook/The%20Effect%20-%20Complete%20Book.pdf) has 427 viewer pages and a matching `N/427` footer. Use its one-based page number and the section label. The web edition and published editions have their own locators.
 
 Reviewed the local export from front matter through Chapter 23 and the References heading. The review included prose, tables, visible notation and code, and a rendered-page pass for figures and layouts. The verification log below records examples where the web edition supplies missing notation.
 

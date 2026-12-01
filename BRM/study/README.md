@@ -10,4 +10,9 @@ Start with the [course map](../docs/course-map.md) and check the [learner’s st
 | Class exercise, homework and answer feedback | `class-NN.md` or `hw-NN.md` |
 | Coding exercise | `coding-NN.md` |
 
-No substantive notes or solutions have been commissioned yet. The [existing Chapter 1 extract file](../textbook-extract-C1.md) is empty and remains at its original path. Use the [templates](../templates/) for new outputs.
+## Chapter files
+
+- [Chapter 3 · Describing Variables](ch03/notes.md)
+- [Chapter 1 extract file](../textbook-extract-C1.md) (empty)
+
+Use the [templates](../templates/) for new outputs.

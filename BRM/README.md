@@ -5,7 +5,8 @@ This workspace supports MIM study at TUM Campus Heilbronn with Nick Huntington-K
 | Location | Use |
 | --- | --- |
 | [AGENTS.md](AGENTS.md) | BRM Study Agent instructions and workflow links |
-| [Official/](Official/) | Original textbook export, course PDFs, CSV and student archives |
+| [Textbook/](Textbook/) | Original textbook export |
+| [Official/](Official/) | Course PDFs, CSV and student archives |
 | [Course map](docs/course-map.md) | Schedule, exercise numbers, teaching evidence and question style |
 | [Source register](docs/source-register.md) | Source inventory, provenance, datasets and source-quality issues |
 | [Textbook review](docs/textbook-review.md) | PDF chapter ranges and review checkpoints |
@@ -16,7 +17,7 @@ This workspace supports MIM study at TUM Campus Heilbronn with Nick Huntington-K
 
 ## Resume on another computer
 
-1. Transfer or check out the **whole TUM repository** through a private channel. Open `BRM/` inside it. From `BRM/`, `git rev-parse --show-toplevel` should return the enclosing TUM checkout. A standalone checkout includes the reference PDFs, data and coding ZIPs in `Official/`.
+1. Transfer or check out the **whole TUM repository** through a private channel. Open `BRM/` inside it. From `BRM/`, `git rev-parse --show-toplevel` should return the enclosing TUM checkout. A standalone checkout includes the book in `Textbook/` and the course PDFs, data and coding ZIPs in `Official/`.
 2. Read the [shared instructions](../AGENTS.md), then start with the prompt below. If the editor opened at the TUM root, explicitly direct the model to work in `BRM/`.
 3. If an official source needs restoring or updating, retrieve the corresponding download from the [TUM Moodle course](https://www.moodle.tum.de/course/view.php?id=123158) using your TUM login. The [online textbook](https://theeffectbook.net/) and the [author’s assignments](https://github.com/NickCH-K/TheEffectAssignments) also work independently of Moodle. For the exact local book export, copy the version identified in the [source register](docs/source-register.md) from your existing checkout or backup.
 
