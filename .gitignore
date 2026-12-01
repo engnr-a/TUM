@@ -1,0 +1,25 @@
+# Download metadata and desktop files
+*:Zone.Identifier
+*.Zone.Identifier
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Local tools and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.netrc
+*.pem
+*.key
+
+# Generated outputs and environments
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+.tmp/
